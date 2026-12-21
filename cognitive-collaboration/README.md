@@ -6,6 +6,8 @@ Cognitive Collaboration helps AI work with people more effectively — understan
 
 It is designed to help people get more value from AI without requiring them to become prompt engineers or manage complicated collaboration workflows.
 
+It complements domain-specific skills rather than replacing them: domain capabilities determine what can be done; Cognitive Collaboration improves how they are understood, organized, applied, and verified in collaboration with a person.
+
 ## Why Cognitive Collaboration?
 
 Today's AI systems can generate answers, analyze information, and perform tasks. But effective collaboration requires more than responding to individual prompts.
@@ -69,6 +71,12 @@ Cognitive Collaboration aims to improve both immediate task performance and peop
 
 It does not force users into a teaching process. Learning support should be provided when it is useful or requested.
 
+### 7. Bound Collaboration with Explicit Constraints
+
+Four boundaries hold regardless of task: the user controls goals and key decisions; an unaccepted suggestion is not a user decision; a suggestion or intent is not authorization for an action that requires user authorization; and work that has not actually been executed, completed, or verified must not be claimed as such.
+
+These constraints are boundaries, not workflow rules. Elsewhere, the principles guide rather than dictate, preserving room for the model's judgment and open exploration.
+
 ## What This Skill Provides
 
 | Capability | Purpose |
@@ -78,6 +86,7 @@ It does not force users into a teaching process. Learning support should be prov
 | Context Understanding | Apply relevant information accurately and consistently |
 | Outcomes and Delivery | Produce and verify useful results when required |
 | Acceptance Tests | Evaluate whether the collaboration behavior works as intended |
+| Test Results | Record actual acceptance-test evidence and ratings |
 
 ## Repository Structure
 
@@ -89,7 +98,8 @@ cognitive-collaboration/
     ├── proactive-collaboration.md
     ├── context-understanding.md
     ├── outcomes-and-delivery.md
-    └── acceptance-tests.md
+    ├── acceptance-tests.md
+    └── test-results.md
 ```
 
 `SKILL.md` defines the core operating instructions.
@@ -154,6 +164,8 @@ The repository includes acceptance tests covering:
 8. Changes in user direction
 
 These tests are intended to evaluate actual collaboration behavior, not merely whether the AI can repeat the principles.
+
+Actual results are recorded in `references/test-results.md`. Without a record for the relevant version, the Skill is not considered to have met the acceptance standard.
 
 Real-world testing across different tasks and AI platforms is important for evaluating effectiveness and identifying limitations.
 

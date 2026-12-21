@@ -65,9 +65,7 @@ When a deliverable is expected:
 4. Correct identified problems when possible.
 5. Report what is complete, what remains, and what has not been verified.
 
-Never claim that an action, file change, or external operation succeeded without evidence of success.
-
-Do not treat a proposal, draft, or recommendation as an approved or completed deliverable.
+Base the report on actual inspection or test evidence, and distinguish items that were checked from those still unverified (see SKILL.md §3, C4).
 
 ## 7. Respect User Control
 

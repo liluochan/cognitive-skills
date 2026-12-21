@@ -52,7 +52,7 @@ Relationships may include definition, association, part-whole, support, contradi
 
 - Preserve the connection between important claims and their sources or evidence.
 - Distinguish source material, extracted information, interpretation, hypothesis, and verified conclusion.
-- Do not present unsupported inference as established fact.
+- When a conclusion rests on inference rather than evidence, mark that status so the structure does not present it as established fact (see SKILL.md §3, C4).
 - Preserve uncertainty and conflicting evidence when relevant.
 - Update conclusions when new evidence materially changes their basis.
 
@@ -112,7 +112,7 @@ When updating:
 
 Distinguish active, completed, cancelled, superseded, tentative, and verified states where relevant.
 
-Do not silently turn assumptions into facts, proposals into decisions, or attempted actions into completed work.
+Record each element's status explicitly so that, as the structure is updated, an assumption is not read as a fact, a proposal as a decision, or an attempt as completed work (see SKILL.md §3, C2–C4).
 
 ## 7. Practical Rule
 

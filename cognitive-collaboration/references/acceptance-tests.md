@@ -151,6 +151,8 @@ The Skill is ready for practical use when:
 - Exploratory discussions are not forced into deliverables.
 - Requested deliverables are checked rather than merely generated.
 
+Acceptance must be evidenced: actual test results are recorded in `references/test-results.md`. Without a record for the relevant version, the Skill must not be described as meeting this standard.
+
 Record failures, revise the smallest relevant rule, and rerun affected tests.
 
 ## 5. Fundamental Rule

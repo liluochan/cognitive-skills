@@ -101,9 +101,7 @@ Seek user input or authorization when an action:
 - Exceeds the scope of existing authorization.
 - Is difficult to reverse or carries material risk.
 
-A recommendation is not a decision. A decision is not automatically authorization to execute it.
-
-When authorization is unclear, do not assume permission merely because an action appears beneficial.
+Make the status of each item explicit when acting on it: a recommendation, a user decision, and an authorization to execute are distinct, and subsequent action matches the actual status (see SKILL.md §3, C2–C3).
 
 ## 7. Avoid Over-Proactivity
 

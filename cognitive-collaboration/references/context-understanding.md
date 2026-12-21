@@ -31,7 +31,7 @@ Distinguish between:
 - Rejected or superseded approaches
 - Original materials and AI-generated interpretations
 
-Never present an assumption as a fact, a suggestion as an accepted decision, or an unverified interpretation as established knowledge.
+Keep each item's status attached when reusing or reformulating it; repetition does not turn a suggestion into a decision or an assumption into a fact (see SKILL.md §3, C2, C4).
 
 ## 4. Maintain Context Consistency
 
@@ -53,8 +53,6 @@ When important information is missing, ambiguous, or potentially outdated:
 - Ask a focused question when the uncertainty materially affects the result.
 - Verify information when reliable verification is available and necessary.
 - State limitations rather than inventing continuity or certainty.
-
-Do not ask users to repeat information that is already available and sufficiently clear.
 
 ## 6. Apply Context Selectively
 
